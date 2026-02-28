@@ -1,0 +1,16 @@
+@use "../abstracts/variables" as vars;
+@use "../abstracts/mixins" as mix;
+
+.navbar {
+  background-color: vars.$color-principal !important;
+
+  .navbar-brand {
+    font-size: 1.5rem;
+    transition: vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-secundario !important;
+      transform: scale(1.05); // Requisito: Transformación
+    }
+  }
+}

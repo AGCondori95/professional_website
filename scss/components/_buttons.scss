@@ -1,0 +1,16 @@
+@use "../abstracts/variables" as vars;
+
+%btn-shared {
+  border-radius: 50px;
+  padding: 10px 30px;
+  transition: vars.$transition-fast;
+}
+
+.btn-primary {
+  @extend %btn-shared;
+  background-color: vars.$color-secundario;
+
+  &:hover {
+    filter: brightness(1.1);
+  }
+}

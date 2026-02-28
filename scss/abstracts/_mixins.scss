@@ -1,0 +1,12 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin hover-zoom {
+  transition: transform 0.4s ease;
+  &:hover {
+    transform: scale(1.05);
+  }
+}
